@@ -1,0 +1,48 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#00536f">
+    <title>Кабинет сотрудника — обращения</title>
+    <link href="assets/app.css?v=6" rel="stylesheet">
+</head>
+<body class="app-page">
+
+    <div class="app">
+        <aside class="sidebar">
+            <nav class="sidebar-nav" aria-label="Разделы кабинета">
+                <span class="nav-label">Приёмная</span>
+                <a class="nav-item" href="cabinet.html">Входящие заявки</a>
+                <a class="nav-item is-active" href="support.html" aria-current="page">Обращения <span class="nav-count" id="supportNavCount"></span></a>
+            </nav>
+
+            <div class="sidebar-foot">
+                <div class="staff">
+                    <p class="staff-name" id="staffName">…</p>
+                    <p class="staff-role">Приём и обработка заявок</p>
+                </div>
+                <button type="button" class="btn-ghost" id="logoutBtn">Выйти</button>
+            </div>
+        </aside>
+
+        <div class="main">
+            <header class="topbar">
+                <p class="eyebrow">Приёмная</p>
+                <h1 class="page-title">Обращения в поддержку</h1>
+                <p class="page-sub">Вопросы и проблемы, которые заказчики отправили из личного кабинета.</p>
+            </header>
+
+            <main class="content">
+                <section id="supportList"></section>
+                <p class="footnote">Демонстрационный кабинет</p>
+            </main>
+        </div>
+    </div>
+
+    <script src="assets/data.js?v=6"></script>
+    <script src="assets/store.js?v=6"></script>
+    <script src="assets/support.js?v=6"></script>
+</body>
+</html>
+

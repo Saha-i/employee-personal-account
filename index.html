@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#00536f">
+    <title>Кабинет сотрудника — вход</title>
+    <link href="assets/app.css?v=4" rel="stylesheet">
+</head>
+<body class="login-page">
+
+    <main class="login">
+        <section class="login-brand">
+            <div class="login-brand-body">
+                <p class="eyebrow eyebrow-light">Метрология с 1842 года</p>
+                <h1>Кабинет сотруднрика</h1>
+                <p class="login-lead">Приём и обработка заявок на метрологические работы.</p>
+            </div>
+
+            <div class="login-brand-foot">
+                <div class="ruler" aria-hidden="true"></div>
+                <p>ФГУП «ВНИИМ им. Д.И. Менделеева»<br>Санкт-Петербург, Московский пр., 19</p>
+            </div>
+        </section>
+
+        <section class="login-panel">
+            <div class="login-form">
+                <h2>Вход в кабинет</h2>
+                <p class="login-hint">Доступ только для сотрудников приёмной.</p>
+
+                <form id="loginForm" novalidate>
+                    <div class="field">
+                        <label class="field-label" for="login">Логин</label>
+                        <input id="login" class="field-input" autocomplete="username" autocapitalize="off" spellcheck="false" placeholder="operator">
+                    </div>
+                    <div class="field">
+                        <label class="field-label" for="password">Пароль</label>
+                        <input id="password" type="password" class="field-input" autocomplete="current-password">
+                    </div>
+                    <button type="submit" class="btn-primary" id="submitBtn">Войти</button>
+                    <div id="msg" role="alert" aria-live="polite"></div>
+                </form>
+
+                <div class="demo-note">
+                    <p>Демонстрационный доступ</p>
+                    <p>Логин <code>operator</code> · пароль <code>adminIvanov</code></p>
+                        </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="assets/data.js?v=4"></script>
+    <script src="assets/store.js?v=4"></script>
+    <script src="assets/login.js?v=4"></script>
+</body>
+</html>

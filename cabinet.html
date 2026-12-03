@@ -1,0 +1,70 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#00536f">
+    <title>Кабинет сотрудника — входящие заявки</title>
+    <link href="assets/app.css?v=6" rel="stylesheet">
+</head>
+<body class="app-page">
+
+    <div class="app">
+        <aside class="sidebar">
+            <nav class="sidebar-nav" aria-label="Разделы кабинета" >
+                <span class="nav-label">Приёмная</span>
+                <a class="nav-item is-active" href="cabinet.html" aria-current="page">Входящие заявки</a>
+                <a class="nav-item" href="support.html">Обращения <span class="nav-count" id="supportNavCount"></span></a>
+            </nav>
+
+            <div class="sidebar-foot">
+                <div class="staff">
+                    <p class="staff-name" id="staffName">…</p>
+                    <p class="staff-role">Приём и обработка заявок</p>
+                </div>
+                <button type="button" class="btn-ghost" id="logoutBtn">Выйти</button>
+            </div>
+        </aside>
+
+        <div class="main">
+            <header class="topbar">
+                <p class="eyebrow">Приёмная</p>
+                <h1 class="page-title">Входящие заявки</h1>
+                <p class="page-sub">Заявки, поступившие из кабинета заказчика. Статус меняется по мере обработки.</p>
+            </header>
+
+            <main class="content">
+                <div class="metrics" aria-label="Сводка по статусам">
+                    <div class="metric">
+                        <span class="metric-label">Всего</span>
+                        <span class="metric-value" id="statTotal">0</span>
+                    </div>
+                    <div class="metric received">
+                        <span class="metric-label">Получено</span>
+                        <span class="metric-value" id="statReceived">0</span>
+                    </div>
+                    <div class="metric in_progress">
+                        <span class="metric-label">В процессе</span>
+                        <span class="metric-value" id="statInProgress">0</span>
+                    </div>
+                    <div class="metric done">
+                        <span class="metric-label">Готово</span>
+                        <span class="metric-value" id="statDone">0</span>
+                    </div>
+                </div>
+
+                <section id="ordersList"></section>
+
+                <p class="footnote">Демонстрационный кабинет</p>
+            </main>
+        </div>
+    </div>
+
+    <script src="assets/data.js?v=6"></script>
+    <script src="assets/store.js?v=6"></script>
+    <script src="assets/docx.js?v=6"></script>
+    <script src="assets/cabinet.js?v=6"></script>
+</body>
+</html>
+
+
